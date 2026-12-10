@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Elizabeth Perez — Portafolio</title>
+
+  <!-- Tipografías oficiales: Playfair Display y Lato -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos principal -->
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- Interruptor de tema (claro / oscuro) controlado por CSS -->
+  <body>
+  <input type="checkbox" id="alternar-tema" class="interruptor-tema" aria-label="Cambiar entre modo claro y oscuro">
+  <div class="envoltorio-sitio">
+
+    <!-- MENÚ DE NAVEGACIÓN (LATERAL EN ESCRITORIO / BARRA COMPACTA EN CELULAR) -->
+    <header class="encabezado-sitio">
+      <div class="barra-movil">
+        <a href="#inicio" class="monograma-ep">EP</a>
+
+        <details class="menu-movil-desplegable">
+          <summary class="boton-menu-movil">Menú</summary>
+          <nav class="navegacion-movil" aria-label="Navegación en celular">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre-mi">Sobre mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+          </nav>
+        </details>
+
+        <label for="alternar-tema" class="boton-tema" title="Cambiar modo claro / oscuro">
+  <span class="icono-sol" aria-hidden="true">☀</span>
+  <span class="icono-luna" aria-hidden="true">☾</span>
+</label>
+
+      </div>
+
+      <aside class="menu-lateral" aria-label="Navegación principal">
+        <a href="#inicio" class="monograma-ep">EP</a>
+
+        <nav class="enlaces-laterales">
+          <a href="#inicio" class="enlace-seccion activo">Inicio</a>
+          <a href="#sobre-mi" class="enlace-seccion">Sobre mí</a>
+          <a href="#proyectos" class="enlace-seccion">Proyectos</a>
+          <a href="#servicios" class="enlace-seccion">Servicios</a>
+          <a href="#contacto" class="enlace-seccion">Contacto</a>
+        </nav>
+
+        <div class="pie-menu-lateral">
+          <label for="alternar-tema" class="boton-tema" title="Cambiar modo claro / oscuro">
+            <span class="icono-sol" aria-hidden="true">☀</span>
+            <span class="icono-luna" aria-hidden="true">☾</span>
+          </label>
+        </div>
+      </aside>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="contenido-principal">
+
+      <!-- 1. INICIO -->
+      <section id="inicio" class="seccion-inicio" aria-labelledby="titulo-inicio">
+        <div class="contenido-inicio">
+          <h1 id="titulo-inicio" class="titulo-inicio">Elizabeth<br>Perez.</h1>
+          <p class="subtitulo-inicio">Diseño gráfico · Ilustración · Fotografía</p>
+          <p class="descripcion-inicio">Explora mi trabajo y conoce diferentes formas de expresión visual.</p>
+          <a href="#proyectos" class="boton-principal">Explorar proyectos ↗</a>
+        </div>
+
+        <figure class="personaje-inicio">
+          <img src="assets/img/personaje-inicio.png" alt="Personaje ilustrado de Elizabeth Perez">
+        </figure>
+      </section>
+
+      <!-- 2. SOBRE MÍ -->
+      <section id="sobre-mi" class="seccion-sobre-mi" aria-labelledby="titulo-sobre-mi">
+        <figure class="personaje-sobre-mi">
+          <img src="assets/img/personaje-elizabeth.jpg" alt="Personaje ilustrado de Elizabeth Perez">
+        </figure>
+        <div class="texto-sobre-mi">
+          <h2 id="titulo-sobre-mi" class="titulo-seccion">Sobre mí</h2>
+          <p>¡Hola! Soy Elizabeth Perez, diseñadora gráfica.</p>
+          <p>Me gusta explorar diferentes formas de expresión visual a través del diseño, la ilustración y la fotografía. Disfruto experimentar con colores, formas, estilos y técnicas, buscando nuevas maneras de comunicar ideas y desarrollar propuestas creativas.</p>
+          <p>Me inspiran el arte, la música, la cultura, mi entorno y todo aquello que despierta mi curiosidad. Me gusta aprender, descubrir nuevas referencias y encontrar inspiración tanto en lo cotidiano como en mis raíces.</p>
+          <p>Este portafolio reúne mis proyectos personales, escolares y trabajos para clientes, reflejando mis intereses, mi creatividad y mi camino dentro del diseño gráfico.</p>
+        </div>
+      </section>
+
+      <!-- 3. PROYECTOS -->
+      <section id="proyectos" class="seccion-proyectos" aria-labelledby="titulo-proyectos">
+        <h2 id="titulo-proyectos" class="titulo-seccion">Proyectos</h2>
+        <p class="introduccion-proyectos">Una selección de trabajos personales, escolares y colaboraciones con clientes que reflejan mi creatividad y distintas formas de explorar el diseño gráfico.</p>
+
+        <div class="grilla-proyectos">
+          <!-- Categoría 1: Identidad de marca -->
+          <article class="tarjeta-categoria">
+            <figure class="imagen-categoria">
+              <img src="assets/img/marcador-identidad.jpg" alt="Fotografía destacada de Identidad de marca">
+            </figure>
+            <h3 class="titulo-categoria">Identidad de marca</h3>
+            <p class="descripcion-categoria">Propuestas visuales creadas para dar personalidad e identidad a diferentes marcas.</p>
+            <a href="proyectos/identidad.html" class="boton-enlace">Ver más proyectos ↗</a>
+          </article>
+
+          <!-- Categoría 2: Ilustraciones -->
+          <article class="tarjeta-categoria">
+            <figure class="imagen-categoria">
+              <img src="assets/img/marcador-ilustraciones.jpg" alt="Fotografía destacada de Ilustraciones">
+            </figure>
+            <h3 class="titulo-categoria">Ilustraciones</h3>
+            <p class="descripcion-categoria">Exploraciones visuales que expresan ideas mediante diferentes estilos y técnicas.</p>
+            <a href="proyectos/ilustraciones.html" class="boton-enlace">Ver más proyectos ↗</a>
+          </article>
+
+          <!-- Categoría 3: Publicidad y diseño para redes sociales -->
+          <article class="tarjeta-categoria">
+            <figure class="imagen-categoria">
+              <img src="assets/img/marcador-publicidad.jpg" alt="Fotografía destacada de Publicidad y diseño para redes sociales">
+            </figure>
+            <h3 class="titulo-categoria">Publicidad y diseño para redes sociales</h3>
+            <p class="descripcion-categoria">Diseños para comunicar y promocionar productos, servicios y eventos en distintos formatos.</p>
+            <a href="proyectos/publicidad.html" class="boton-enlace">Ver más proyectos ↗</a>
+          </article>
+
+          <!-- Categoría 4: Fotografía -->
+          <article class="tarjeta-categoria">
+            <figure class="imagen-categoria">
+              <img src="assets/img/marcador-fotografia.jpg" alt="Fotografía destacada de Fotografía">
+            </figure>
+            <h3 class="titulo-categoria">Fotografía</h3>
+            <p class="descripcion-categoria">Imágenes que exploran la composición, los detalles y diferentes formas de capturar momentos.</p>
+            <a href="proyectos/fotografia.html" class="boton-enlace">Ver más proyectos ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. SERVICIOS -->
+      <section id="servicios" class="seccion-servicios" aria-labelledby="titulo-servicios">
+        <h2 id="titulo-servicios" class="titulo-seccion">Servicios</h2>
+        <p class="texto-servicios">Soluciones visuales pensadas para pequeñas empresas y emprendedores que buscan claridad y presencia.</p>
+
+        <div class="lista-servicios">
+          <article class="item-servicio">
+            <h3 class="titulo-servicio">Identidad visual y logotipo</h3>
+            <p>Construcción de marcas coherentes con logotipo, paleta de colores y bases visuales listas para usarse.</p>
+          </article>
+
+          <article class="item-servicio">
+            <h3 class="titulo-servicio">Ilustración personalizada</h3>
+            <p>Ilustraciones editoriales, personajes y recursos gráficos originales para dar carácter a tu proyecto.</p>
+          </article>
+
+          <article class="item-servicio">
+            <h3 class="titulo-servicio">Piezas gráficas y publicidad</h3>
+            <p>Diseño de material promocional, empaques, menús, carteles y publicaciones para conectar con tus clientes.</p>
+          </article>
+
+          <article class="item-servicio">
+            <h3 class="titulo-servicio">Fotografía de producto y visual</h3>
+            <p>Registro visual cuidado para mostrar tus productos o procesos con estética limpia y natural.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. CONTACTO -->
+      <section id="contacto" class="seccion-contacto" aria-labelledby="titulo-contacto">
+        <h2 id="titulo-contacto" class="titulo-seccion">Contacto</h2>
+        <p class="texto-contacto">¿Tienes un proyecto, una propuesta o simplemente quieres conocer más sobre mi trabajo?</p>
+        <p class="texto-contacto">Me encantará leerte y conocer tus ideas.</p>
+
+        <ul class="datos-contacto">
+          <li class="dato-item">
+            <span class="icono-contacto" aria-hidden="true">✉</span>
+            <span class="etiqueta-dato">Correo electrónico:</span>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=emilyeliza1405@gmail.com" target="_blank" rel="noopener" class="enlace-dato">emilyeliza1405@gmail.com</a>
+          </li>
+
+          <li class="dato-item">
+            <span class="icono-contacto" aria-hidden="true">☎</span>
+            <span class="etiqueta-dato">Teléfono / WhatsApp:</span>
+            <a href="tel:+527351864221" class="enlace-dato">+52 735 542 2310</a>
+            <a href="https://wa.me/5217351864221" target="_blank" rel="noopener" class="enlace-dato">WhatsApp</a>
+          </li>
+
+          <li class="dato-item">
+            <span class="icono-contacto" aria-hidden="true">◎</span>
+            <span class="etiqueta-dato">Redes sociales:</span>
+            <a href="https://www.instagram.com/zile_update?gwpx=bGZtbDUzZWcxMnd4" target="_blank" rel="noopener" class="enlace-dato">Instagram</a>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+
+</body>
+</html>
+

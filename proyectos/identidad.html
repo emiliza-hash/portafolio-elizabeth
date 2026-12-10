@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Identidad de marca — Elizabeth Perez</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <input type="checkbox" id="alternar-tema" class="interruptor-tema" aria-label="Cambiar entre modo claro y modo oscuro">
+
+  <div class="envoltorio-sitio">
+
+    <header class="encabezado-sitio">
+      <div class="barra-movil">
+        <a href="../index.html#inicio" class="monograma-ep">EP</a>
+
+        <details class="menu-movil-desplegable">
+          <summary class="boton-menu-movil">Menú</summary>
+          <nav class="navegacion-movil" aria-label="Navegación en celular">
+            <a href="../index.html#inicio">Inicio</a>
+            <a href="../index.html#sobre-mi">Sobre mí</a>
+            <a href="../index.html#proyectos">Proyectos</a>
+            <a href="../index.html#servicios">Servicios</a>
+            <a href="../index.html#contacto">Contacto</a>
+          </nav>
+        </details>
+
+        <label for="alternar-tema" class="boton-tema" title="Cambiar modo claro / oscuro">
+          <span class="icono-sol" aria-hidden="true">☀</span>
+          <span class="icono-luna" aria-hidden="true">☾</span>
+        </label>
+      </div>
+
+      <aside class="menu-lateral" aria-label="Navegación principal">
+        <a href="../index.html#inicio" class="monograma-ep">EP</a>
+
+        <nav class="enlaces-laterales">
+          <a href="../index.html#inicio" class="enlace-seccion">Inicio</a>
+          <a href="../index.html#sobre-mi" class="enlace-seccion">Sobre mí</a>
+          <a href="../index.html#proyectos" class="enlace-seccion activo">Proyectos</a>
+          <a href="../index.html#servicios" class="enlace-seccion">Servicios</a>
+          <a href="../index.html#contacto" class="enlace-seccion">Contacto</a>
+        </nav>
+
+        <div class="pie-menu-lateral">
+          <label for="alternar-tema" class="boton-tema" title="Cambiar modo claro / oscuro">
+            <span class="icono-sol" aria-hidden="true">☀</span>
+            <span class="icono-luna" aria-hidden="true">☾</span>
+          </label>
+        </div>
+      </aside>
+    </header>
+
+    <main class="contenido-principal">
+      <section class="seccion-galeria" aria-labelledby="titulo-galeria">
+        <h1 id="titulo-galeria" class="titulo-seccion">Identidad de marca</h1>
+        <p class="introduccion-galeria">Una colección de propuestas visuales enfocadas en transmitir la personalidad, esencia y valores de diferentes marcas.</p>
+
+        <div class="galeria-imagenes">
+          <figure class="foto-galeria">
+            <img src="../assets/img/identidad-01.jpg" alt="Fotografía de propuesta de identidad de marca 1">
+          </figure>
+          <figure class="foto-galeria">
+            <img src="../assets/img/identidad-02.jpg" alt="Fotografía de propuesta de identidad de marca 2">
+          </figure>
+          <figure class="foto-galeria">
+            <img src="../assets/img/identidad-03.jpg" alt="Fotografía de propuesta de identidad de marca 3">
+          </figure>
+          
+        </div>
+
+        <a href="../index.html#proyectos" class="boton-enlace">← Volver a Proyectos</a>
+      </section>
+    </main>
+
+  </div>
+
+</body>
+</html>
+
