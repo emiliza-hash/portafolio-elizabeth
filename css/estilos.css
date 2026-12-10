@@ -28,19 +28,6 @@
 
 /* ACTIVACIÓN DE MODO OSCURO CON EL BOTÓN SOL/LUNA (SIN JAVASCRIPT) */
 .interruptor-tema:checked ~ .envoltorio-sitio {
-    .interruptor-tema {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  appearance: none;
-  -webkit-appearance: none;
-}
   --fondo-pagina: var(--cafe-oscuro);
   --texto-pagina: var(--crema);
   --texto-secundario: var(--arena);
@@ -127,10 +114,12 @@ a {
   color: var(--acento-secundario);
 }
 
-/* 4. NAVEGACIÓN EN CELULAR (BARRA SUPERIOR COMPACTA) */
+/* 4. NAVEGACIÓN EN CELULAR (BARRA SUPERIOR COMPACTA FIJA) */
 .barra-movil {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  width: 100%;
   z-index: 30;
   display: flex;
   align-items: center;
@@ -140,6 +129,12 @@ a {
   background-color: var(--fondo-menu);
   color: var(--texto-menu);
   border-bottom: 1px solid var(--linea-menu);
+}
+
+@media (max-width: 959px) {
+  .contenido-principal {
+    padding-top: 4.2rem;
+  }
 }
 
 .monograma-ep {
@@ -643,7 +638,3 @@ a {
   object-fit: cover;
   display: block;
 }
-
-
-
-
